@@ -5,7 +5,7 @@ syntax "Conf" "\.c[o]?nf$"
 ## Strings
 icolor white ""(\\.|[^"])*""
 ## Comments
-icolor brightblue "^[[:space:]]*#.*$"
-icolor cyan "^[[:space:]]*##.*$"
+icolor gray "^[[:space:]]*#.*$"
+icolor slate "^[[:space:]]*##.*$"
 ## Trailing spaces
 color ,green "[[:space:]]+$"

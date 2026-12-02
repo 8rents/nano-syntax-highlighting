@@ -35,8 +35,8 @@ color yellow ""(\\.|[^"])*""
 color yellow "'(\\.|[^'])*'"
 
 ## Comments
-color cyan "(^|[[:space:]])#.*$"
-color brightcyan "(^|[[:space:]])##.*$"
+color grey "(^|[[:space:]])#.*$"
+color white "(^|[[:space:]])##.*$"
 color brightwhite,yellow "\<(FIXME|TODO|XXX)\>"
 
 ## Trailing spaces

@@ -56,15 +56,15 @@ syntax "git-rebase-todo" "git-rebase-todo$"
 color yellow ".*"
 
 # Comments
-color brightblack "^#.*"
+color black "^#.*"
 
 # Rebase commands
 color green       "^(e|edit) [0-9a-f]{7,40}"
 color green       "^#  (e, edit)"
 color brightgreen "^(f|fixup) [0-9a-f]{7,40}"
 color brightgreen "^#  (f, fixup)"
-color brightwhite "^(p|pick) [0-9a-f]{7,40}"
-color brightwhite "^#  (p, pick)"
+color white "^(p|pick) [0-9a-f]{7,40}"
+color white "^#  (p, pick)"
 color blue        "^(r|reword) [0-9a-f]{7,40}"
 color blue        "^#  (r, reword)"
 color brightred   "^(s|squash) [0-9a-f]{7,40}"
