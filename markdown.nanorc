@@ -13,16 +13,16 @@ color bold,white,plum "^#{6,6} .*"
 
 
 # My header fade
-color bold,lightcyan
-color bold,cyan
-color bold,lagoon
-color bold,sea
-color bold,lightblue
-color bold,plum
+#color bold,lightcyan
+#color bold,cyan
+#color bold,lagoon
+#color bold,sea
+#color bold,lightblue
+#color bold,plum
 
 # quotes
-color pink  start="^>" end="^$"
-color pink  "^>.*"
+color magenta  start="^>" end="^$"
+color magenta  "^>.*"
 
 # Emphasis
 
@@ -35,19 +35,19 @@ color bold,lightblue "(^|[[:space:]])(__[^ ][^_]*__|\*\*[^ ][^*]*\*\*)"
 color red "(^|[[:space:]])~~[^ ][^~]*~~"
 
 # horizontal rules
-color bold,gray "^(---+|===+|___+|\*\*\*+)\s*$"
+color bold,lightblack "^(---+|===+|___+|\*\*\*+)\s*$"
 
 # lists
 color magenta "^[[:space:]]*[\*+-] |^[[:space:]]*[0-9]+\. "
 
 # leading whitespace
-color gray "^[[:space:]]+"
+color lightblack "^[[:space:]]+"
 
 # misc
 color white "\(([CcRr]|[Tt][Mm])\)" "\.{3}" "(^|[[:space:]])\-\-($|[[:space:]])"
 
 # links
-color sky "\[[^]]+\]"
+color cyan "\[[^]]+\]"
 color cyan "\[([^][]|\[[^]]*\])*\]\([^)]+\)"
 
 # images
